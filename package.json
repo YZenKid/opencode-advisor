@@ -1,11 +1,14 @@
 {
   "name": "opencode-advisor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Independent per-session advisor hook for OpenCode V2 that injects concrete concerns and posts visible active/concern notices in chat.",
   "type": "module",
   "main": "index.ts",
   "keywords": ["opencode", "plugin", "advisor", "openchamber"],
   "license": "MIT",
+  "scripts": {
+    "test": "bun test/advisor.test.ts"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/YZenKid/opencode-advisor.git"
